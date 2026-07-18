@@ -1,0 +1,54 @@
+p{
+
+ font-family:Roboto;
+
+}
+.paragraph{
+
+ font-size: 36px;
+ font-weight:bold;
+ font-style:italic;
+ text-align:center;
+ width: 800px;
+ line-height: 60px;
+ margin-bottom:100px ;
+}
+.video-stats{
+ 
+ font-size:14px;
+ color:rgb(128, 128, 128);
+ margin-bottom:100px;
+ 
+
+
+}
+.apple{
+ 
+ color:white;
+ background-color:rgb(170, 9, 9) ;
+ 
+ padding-top:18px;
+ padding-bottom:18px;
+ text-align: center;
+ 
+
+}
+.span-p{
+ cursor: pointer;
+ margin-left: 12px;
+   
+}
+.span-p:hover{
+ text-decoration:underline;
+ 
+
+}
+.span-example{
+ color: red;
+
+}
+.span-example:hover{
+ color: rgb(14, 215, 233);
+ text-decoration: underline;
+
+}

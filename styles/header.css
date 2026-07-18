@@ -1,0 +1,220 @@
+.header {
+  height:55px ;
+  
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+
+  background-color: white;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(227, 227, 227);
+  
+  
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between ;
+
+}
+
+.left-section{
+ 
+  display: flex;
+  align-items: center;
+}
+
+.middle-section{
+ 
+  flex:1;
+  margin-left:70px;
+  margin-right:35px;
+  max-width: 500px;
+  display:flex;
+  align-items:center ;
+}  
+
+.right-section{
+  display: flex;
+  width:180px ;
+  flex-shrink:0 ;
+  align-items: center;
+  justify-content:space-between ;
+  
+
+  
+}
+.menu{
+ height:24px ;
+ margin-left:18px ;
+ margin-right: 20px;
+
+}
+
+.youtube-icone{
+  height:90px ;
+ 
+
+
+}
+
+.search-bar{
+ flex:1;
+ height:25px;
+ padding-left:10px;
+ font-size: 16px;
+ border-width:1px;
+ border-style:solid;
+ border-color:gray;
+ border-radius:1px;
+ box-shadow:inset 1px 2px 1px  rgba(0,0,0,0.05);
+ width:0 ;
+
+}
+
+.search-bar::placeholder{
+  font-family:roboto,arial ;
+  font-size: 16px;
+  
+}
+
+.search-icone{
+ height:16px;
+ margin-top:4px ;
+ 
+}
+
+.search-button{
+  height:29px;
+  width:60px;
+ background-color:rgb(225, 225, 225) ;
+ border-width: 1px;
+ border-style:solid;
+ border-color:gray;
+ margin-left:-1px ;
+ margin-right:8px ;
+
+ position: relative;
+
+}
+.search-button .tooltip{
+  position: absolute;
+  background-color: gray;
+  color: white;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  padding-left: 8px;
+  padding-right: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  bottom:-30px ;
+  right:2px ;
+  opacity: 0;
+  transition: opacity 0.5;
+  pointer-events: none;
+}
+
+.search-button:hover .tooltip{
+ opacity: 1;
+
+}
+.mic-icone{
+ height: 15px;
+ width:15px ;
+ margin-top:4px;
+
+
+
+}
+
+.mic-button{
+ height: 30px;
+ width:30px;
+ border-radius:50%;
+ border-width:0;
+ background-color:rgb(223, 223, 223);
+
+}
+
+.create-icone{
+  height: 20px;
+  margin-top:2px ;
+
+
+}
+
+.create-button{
+  height:30px;
+  border:none ;
+  background-color: rgb(250, 250, 250);
+  border-radius:50%;
+ 
+
+}
+
+.notification-icone{
+  height:30px;
+
+
+}
+
+.notifications-icon-container{
+ position: relative;
+
+}
+
+.notification-count{
+ position: absolute;
+ top: -2px;
+ right: -1px;
+ background-color: red;
+ color: white;
+ font-family: roboto,arial;
+ font-size: 12px;
+ padding-left: 6px;
+ padding-right:6px;
+ padding-top:2px;
+ padding-bottom: 2px;
+ border-radius:50%;
+}
+
+.notification-button{
+  height:30px;
+  border:none ;
+  background-color: white;
+ 
+
+
+
+}
+
+.profile-pic{
+  border-radius:50%;
+  height:35px;
+
+
+
+}
+
+
+  
+
+
+
+
+.apps-button{
+ 
+ height: 30px;
+ border:none ;
+ background-color: white;
+}
+
+.apps-icone{
+ 
+   height: 24px;
+
+
+
+
+}
